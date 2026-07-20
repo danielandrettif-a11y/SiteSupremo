@@ -1,0 +1,23 @@
+.DS_Store
+Thumbs.db
+
+# Codex / agentes locais
+.agents/
+.codex/
+
+# Git local quebrado ou alternativo neste projeto
+.git/
+.git-supremo/
+.git-broken-backup-*/
+
+# Cache e arquivos usados para extrair dados do cardapio
+brendi_nuxt/
+brendi-menu.html
+brendi-menu-data.json
+build_complete_menu.py
+download_brendi_images.py
+extract_brendi_debug.py
+extract_brendi_menu.py
+
+# Pacotes gerados
+*.zip
