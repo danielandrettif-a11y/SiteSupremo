@@ -1,7 +1,7 @@
 window.supremoMenuItems = [
   {
     "name": "1x Parque Aurora + 1x Ips + Batat frita + Refri 1,5l",
-    "category": "promocoes combos",
+    "category": "destaques promocoes combos",
     "categoryName": "Combos Supremo",
     "description": "Parque Aurora - Pão brioche, suculenta carne de 120g, mussarela, maionese, alface e tomate.\n\nIps - Pão brioche, frango empanado,  mussarela, ovo, salada e maionese.",
     "price": "R$ 50,90",
@@ -11,7 +11,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "2 Nova Brasília + 2 Cocas lata + 2 Batatas Frita",
-    "category": "promocoes combos",
+    "category": "destaques promocoes combos",
     "categoryName": "Combos Supremo",
     "description": "Pão brioche, blend com 150g de carne, cheddar cremoso, bacon em tiras, onion rings e cebola caramelizada.",
     "price": "R$ 61,90",
@@ -21,7 +21,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Pizza 12 Fatias + Refri 1,5l",
-    "category": "promocoes combos",
+    "category": "destaques promocoes combos",
     "categoryName": "Combos Supremo",
     "description": "Aproveite a melhor pizza que a Supremo pode te oferecer com direito a refrigerante!",
     "price": "R$ 79,90",
@@ -31,7 +31,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Pizzas 4 fatias",
-    "category": "promocoes pizzas",
+    "category": "tamanhos-pizza",
     "categoryName": "Experimente nossas  pizzas novas!",
     "description": "Monte sua pizza escolhendo os sabores no cardápio oficial da Brendi.",
     "price": "Consultar no Brendi",
@@ -41,7 +41,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Pizzas 8 fatias",
-    "category": "promocoes pizzas",
+    "category": "tamanhos-pizza",
     "categoryName": "Experimente nossas  pizzas novas!",
     "description": "Monte sua pizza escolhendo os sabores no cardápio oficial da Brendi.",
     "price": "Consultar no Brendi",
@@ -91,7 +91,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Alphaville",
-    "category": "burgers",
+    "category": "destaques burgers",
     "categoryName": "Burguers Artesanal",
     "description": "Pão brioche, delicioso blend com 150g de carne, mussarela, ovo salada e maionese da casa. \nAcompanha batata frita.",
     "price": "R$ 26,00",
@@ -111,7 +111,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Capão",
-    "category": "burgers",
+    "category": "destaques burgers",
     "categoryName": "Burguers Artesanal",
     "description": "Brioche, carne 120g, mussarela, bacon, cebola caramelizada e barbecue",
     "price": "R$ 28,00",
@@ -161,7 +161,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Jockey",
-    "category": "burgers",
+    "category": "destaques burgers",
     "categoryName": "Burguers Artesanal",
     "description": "Pão brioche, dois blends de 150g cada, mussarela, ovo, bacon em tiras, salada e maionese da casa.\nAcompanha batata frita.",
     "price": "R$ 38,00",
@@ -171,7 +171,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Maionese Extra",
-    "category": "burgers",
+    "category": "adicionais",
     "categoryName": "Burguers Artesanal",
     "description": "1 unidade somente",
     "price": "R$ 2,00",
@@ -461,7 +461,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Banana Nevada",
-    "category": "doces",
+    "category": "pizzas-doces",
     "categoryName": "Pizzas Doces",
     "description": "Mussarela, banana, açúcar, canela e muito chocolate branco.",
     "price": "Escolha o tamanho",
@@ -471,7 +471,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Brownie",
-    "category": "doces",
+    "category": "pizzas-doces",
     "categoryName": "Pizzas Doces",
     "description": "Chocolate branco, chocolate de avelã e brownie.",
     "price": "Escolha o tamanho",
@@ -481,7 +481,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Chessecake de limão",
-    "category": "doces",
+    "category": "pizzas-doces",
     "categoryName": "Pizzas Doces",
     "description": "Cream chesse, chocolate branco e raspas de limão",
     "price": "Escolha o tamanho",
@@ -491,7 +491,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "KitKat",
-    "category": "doces",
+    "category": "pizzas-doces",
     "categoryName": "Pizzas Doces",
     "description": "Chocolate e KitKat Original",
     "price": "Escolha o tamanho",
@@ -501,7 +501,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "M&Ms",
-    "category": "doces",
+    "category": "pizzas-doces",
     "categoryName": "Pizzas Doces",
     "description": "Chocolate e M&Ms original.",
     "price": "Escolha o tamanho",
@@ -511,7 +511,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Oreo",
-    "category": "doces",
+    "category": "pizzas-doces",
     "categoryName": "Pizzas Doces",
     "description": "Chocolate branco e biscoito Oreo original",
     "price": "Escolha o tamanho",
@@ -521,7 +521,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Paçoca",
-    "category": "doces",
+    "category": "pizzas-doces",
     "categoryName": "Pizzas Doces",
     "description": "Chocolate e Paçoca",
     "price": "Escolha o tamanho",
@@ -531,7 +531,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Sensação",
-    "category": "doces",
+    "category": "pizzas-doces",
     "categoryName": "Pizzas Doces",
     "description": "Chocolate e morango",
     "price": "Escolha o tamanho",
@@ -541,7 +541,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Batata com cheddar e bacon",
-    "category": "entradas",
+    "category": "porcoes",
     "categoryName": "Uma entradinha não faz mal a ninguem!",
     "description": "Cheddar muitooo cremoso e bastante bacon. Entrada perfeita!",
     "price": "R$ 27,99",
@@ -551,7 +551,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "batata com costela e cream cheese",
-    "category": "entradas",
+    "category": "porcoes",
     "categoryName": "Uma entradinha não faz mal a ninguem!",
     "description": "Produto disponível no cardápio oficial da Brendi.",
     "price": "R$ 27,00",
@@ -561,7 +561,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Batata frita tradicional",
-    "category": "entradas",
+    "category": "porcoes",
     "categoryName": "Uma entradinha não faz mal a ninguem!",
     "description": "Não há quem resista a uma porção de batata frita. Sequinha e crocantes, essa é pra você",
     "price": "R$ 19,90",
@@ -571,7 +571,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Coxinha sem massa",
-    "category": "entradas",
+    "category": "porcoes",
     "categoryName": "Uma entradinha não faz mal a ninguem!",
     "description": "3 unidades de coxinha sem massa, feitas com Catupiry Original.\nCrocante por fora, molhadinha por dentro, e na medida certa!\n\nAcompanham molho barbecue e alho frito.",
     "price": "Consultar no Brendi",
@@ -581,7 +581,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Mini Nugget's Supreme (5 unidades)",
-    "category": "entradas",
+    "category": "porcoes",
     "categoryName": "Uma entradinha não faz mal a ninguem!",
     "description": "A entrada queridinha da galera! Crocante o suficiente pra te surpreender!",
     "price": "R$ 9,90",
@@ -591,7 +591,7 @@ window.supremoMenuItems = [
   },
   {
     "name": "Onion Rings  (12unid)",
-    "category": "entradas",
+    "category": "porcoes",
     "categoryName": "Uma entradinha não faz mal a ninguem!",
     "description": "Porção com 12 Onions beem crocante.",
     "price": "R$ 11,90",
