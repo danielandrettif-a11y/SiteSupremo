@@ -91,7 +91,7 @@ const html = `<!doctype html>
     <meta property="og:description" content="Hambúrgueres, pizzas, combos e entradas da Supremo em Campos dos Goytacazes.">
     <meta property="og:url" content="${siteUrl}/cardapio.html">
     <meta property="og:image" content="${siteUrl}/assets/hero-supremo-exato.png">
-    <link rel="stylesheet" href="styles.css?v=32">
+    <link rel="stylesheet" href="styles.css?v=33">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
